@@ -38,8 +38,8 @@ window.SITE = {
     {
       title: "From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models",
       authors: ["Cristina López Amado", "Marco Fumero", "Francesco Locatello"],
-      venue: "International Conference on Learning Representations 2027",
-      year: "2026",
+      venue: "International Conference on Learning Representations (ICLR)",
+      year: "2027",
       image: "assets/img/paper-3.png",
       imageAlt: "Illustrative placeholder for the third paper; replace with your paper figure",
       selected: true,
@@ -48,7 +48,7 @@ window.SITE = {
     {
       title: "Sink vs. diagonal patterns as mechanisms for attention switch and oversmoothing prevention",
       authors: ["Peter Súkeník","Cristina López Amado", "Christoph H Lampert","Marco Mondelli"],
-      venue: "Advances in Neural Information Processing Systems",
+      venue: "Advances in Neural Information Processing Systems (NeurIPS)",
       year: "2026",
       image: "assets/img/paper-2.png",
       imageAlt: "Illustrative placeholder for the second paper; replace with your paper figure",
