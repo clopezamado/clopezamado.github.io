@@ -38,7 +38,7 @@ window.SITE = {
     {
       title: "From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models",
       authors: ["Cristina López Amado", "Marco Fumero", "Francesco Locatello"],
-      venue: "Preprint",
+      venue: "International Conference on Learning Representations 2027",
       year: "2026",
       image: "assets/img/paper-3.png",
       imageAlt: "Illustrative placeholder for the third paper; replace with your paper figure",
