@@ -16,7 +16,7 @@ window.SITE = {
   // Paragraphs may contain HTML links and italics. Edit text between backticks.
   biography: [
     `Hi! I am Cristina, a PhD student at <a href="https://ista.ac.at">ISTA</a>, happy to be co-advised by Professor <a href="http://marcomondelli.com/">Marco Mondelli</a> and Professor <a href="https://cvml.ista.ac.at/">Christoph Lampert</a>. I am also a member of the  <a href="https://ellis.eu/research/phd-postdoc">ELLIS</a> PhD Program. `,
-    `Before joining ISTA, I obtained a master's degree in Mathematics at the <a href="https://www.maths.ox.ac.uk/u">University of Oxford</a> and two bachelor's degrees in Mathematics and Computer Engineering at the <a href="https://www.usc.gal/es">University of Santiago de Compostela</a>.`,
+    `Before joining ISTA, I obtained a master's degree in Mathematics at the <a href="https://www.maths.ox.ac.uk/">University of Oxford</a> and two bachelor's degrees in Mathematics and Computer Engineering at the <a href="https://www.usc.gal/es">University of Santiago de Compostela</a>.`,
     `My research interests include deep learning theory, neural network expressivity, and the geometry and dynamics of learned models. Currently, I am interested in understanding how and why models memorize their training data, and in developing methods to detect memorization. More broadly, I enjoy connecting mathematical analysis with empirical observations and exploring how theoretical insights can inform practice.`
   ],
   contactText: "",
